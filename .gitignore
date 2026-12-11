@@ -1,0 +1,12 @@
+# Not used by the website
+WhatsApp Image*
+img.jpeg
+reference/
+LSPS/
+PQ/
+images/_trash/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
